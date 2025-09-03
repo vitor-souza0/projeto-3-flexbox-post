@@ -1,0 +1,59 @@
+/* 0. Reset da pagina */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 1. Estilos gerais para a página */
+
+body {
+    font-family: lato, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    /* adiciona um respiro caso a tela seja pequena */
+}
+
+/* 2. O componete do post - O foco do nosso estudo! */
+
+.post-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 700px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+    flex-direction: row-reverse;
+}
+
+/* 3. Estilos ods 'filhos' do flexbox */
+
+.post-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.post-content {
+    padding: 20px;
+}
+
+.post-title {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #2d3748;
+}
+
+.post-excerpt {
+    margin-bottom: 0;
+    color: #718096;
+    line-height: 1.6;
+}
